@@ -1,4 +1,4 @@
-package io.github.bizcub.totemFromAnything.platform;
+package io.github.bizcub.totemFromAnything.forge;
 
 import io.github.bizcub.totemFromAnything.TotemFromAnything;
 import net.minecraftforge.fml.common.Mod;
